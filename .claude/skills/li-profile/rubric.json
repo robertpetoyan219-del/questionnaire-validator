@@ -1,0 +1,56 @@
+{
+  "about": "The profile score: ten parts, 100 points. Score each part from what the user pasted. Be strict: a first profile usually scores 40 to 60, and a kind score helps nobody.",
+  "total": 100,
+  "parts": [
+    {
+      "part": "headline",
+      "points": 15,
+      "top_score": "Says who you help and what changes for them, has one proof point, and uses most of the 220 characters. A job title alone gets 3 at most."
+    },
+    {
+      "part": "about_opening",
+      "points": 15,
+      "top_score": "What shows above the fold of the about section speaks to the reader's problem and how you solve it. No stock adjectives like 'passionate', no bio written as 'he' or 'she', no opening on your name."
+    },
+    {
+      "part": "about_rest",
+      "points": 10,
+      "top_score": "Talks to one reader as 'you': their problem, your fix, a number that proves it, and a next step. Shorter than 1,500 characters."
+    },
+    {
+      "part": "experience",
+      "points": 15,
+      "top_score": "The current role has one line of scope and two or three results with numbers. Older roles get one line each. Results, not duties."
+    },
+    {
+      "part": "featured",
+      "points": 10,
+      "top_score": "Three items: your best post, something that proves your work, and the way to reach you. Nothing out of date."
+    },
+    {
+      "part": "proof",
+      "points": 10,
+      "top_score": "At least three recent recommendations that name a result, plus numbers or named clients anywhere on the profile."
+    },
+    {
+      "part": "activity",
+      "points": 10,
+      "top_score": "A post or comment in the last seven days. An empty activity section makes the profile look abandoned."
+    },
+    {
+      "part": "photo",
+      "points": 5,
+      "top_score": "Recent, face fills most of the frame, eyes visible, plain background."
+    },
+    {
+      "part": "banner",
+      "points": 5,
+      "top_score": "One line of what you do and one way to reach you. Not the default background."
+    },
+    {
+      "part": "reach_me",
+      "points": 5,
+      "top_score": "A custom profile URL, contact details that actually reach you, and the same name or handle you use elsewhere."
+    }
+  ]
+}

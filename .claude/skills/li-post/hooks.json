@@ -1,0 +1,173 @@
+{
+  "about": "21 hook formulas for the first line of a LinkedIn post. 'pattern' is the shape, 'example' is one filled in, 'use_when' says what kind of idea it suits, 'goes_wrong' is how it usually gets wasted. Pick by the idea, never by habit, and never use the same formula twice in a row.",
+  "hooks": [
+    {
+      "n": 1,
+      "name": "Hard Number",
+      "pattern": "{number} {things} in {time}. {What the number showed.}",
+      "example": "312 cold emails in 30 days. 4 replies. All 4 had one thing in common.",
+      "use_when": "you have a count, a cost or a result that surprises",
+      "goes_wrong": "the number is round or vague (\"hundreds of emails\"), so nobody believes it"
+    },
+    {
+      "n": 2,
+      "name": "The Flip",
+      "pattern": "Everyone says {common advice}. I did the opposite and {result}.",
+      "example": "Everyone says post every day. I post twice a week and my reach went up.",
+      "use_when": "your result goes against advice people repeat",
+      "goes_wrong": "the opposite is only a pose and the post has no result to back it"
+    },
+    {
+      "n": 3,
+      "name": "Price of a Mistake",
+      "pattern": "{Mistake} cost me {amount or time}.",
+      "example": "Not writing a contract cost me 14,000 dollars and a friend.",
+      "use_when": "you got something wrong and paid for it",
+      "goes_wrong": "the mistake turns into a humble-brag by line 3"
+    },
+    {
+      "n": 4,
+      "name": "One Year Ago",
+      "pattern": "A year ago I {before}. Today I {after}.",
+      "example": "A year ago I had 300 followers and no clients from LinkedIn. Today 3 of my 5 clients found me here.",
+      "use_when": "you can show a real change over a set time",
+      "goes_wrong": "the middle, the part that caused the change, is missing"
+    },
+    {
+      "n": 5,
+      "name": "Overheard",
+      "pattern": "\"{Something someone said}.\" {Who said it, when.}",
+      "example": "\"We don't need marketing, our product sells itself.\" A founder told me this on Monday.",
+      "use_when": "a sentence someone said sums up a mistake or a belief",
+      "goes_wrong": "the quote is made up. Only use words someone actually said"
+    },
+    {
+      "n": 6,
+      "name": "Borrowed Giant",
+      "pattern": "{Known company or person} does {specific thing}. Most people copy the wrong part.",
+      "example": "Amazon writes the press release before it builds the product. Most teams copy the document and skip the hard part.",
+      "use_when": "a well-known example makes your point and you can add something to it",
+      "goes_wrong": "the post only retells the famous story and adds nothing of yours"
+    },
+    {
+      "n": 7,
+      "name": "One Small Change",
+      "pattern": "One change to {thing} {result with a number}.",
+      "example": "One change to my invoice email got me paid 9 days faster.",
+      "use_when": "a tiny fix had an outsized effect",
+      "goes_wrong": "the change is never actually named until the last line"
+    },
+    {
+      "n": 8,
+      "name": "The Rule I Break",
+      "pattern": "I break one rule of {field} on purpose: {rule}.",
+      "example": "I break one rule of sales on purpose: I tell people our price on the first call.",
+      "use_when": "you have a habit that goes against how your field works",
+      "goes_wrong": "the reason for breaking it is never given"
+    },
+    {
+      "n": 9,
+      "name": "Drop In",
+      "pattern": "{A moment, in the middle of it.}",
+      "example": "It was 11 at night and the client's checkout page had been down for two hours.",
+      "use_when": "the idea comes from a real moment with a person and a cost",
+      "goes_wrong": "it opens with background (\"Back in 2019, I was working at...\") instead of the moment"
+    },
+    {
+      "n": 10,
+      "name": "The Question I Get Most",
+      "pattern": "The question I get most: {question}. My honest answer:",
+      "example": "The question I get most: should I start a newsletter or a podcast? My honest answer: neither, yet.",
+      "use_when": "people really do keep asking you something",
+      "goes_wrong": "the answer is \"it depends\""
+    },
+    {
+      "n": 11,
+      "name": "Myth Check",
+      "pattern": "{Common belief} is wrong. {What you saw instead.}",
+      "example": "\"Nobody reads long posts\" is wrong. My three longest posts are my three most saved.",
+      "use_when": "you have your own evidence against a belief",
+      "goes_wrong": "there's no evidence, only the claim"
+    },
+    {
+      "n": 12,
+      "name": "Side by Side",
+      "pattern": "{A} vs {B}. Same {input}. Very different {result}.",
+      "example": "Two proposals, same client, same price. One got a yes in a day. One got ignored.",
+      "use_when": "two cases differ in one way and the outcome shows it",
+      "goes_wrong": "the cases differ in five ways, so the lesson is a guess"
+    },
+    {
+      "n": 13,
+      "name": "What's in My Kit",
+      "pattern": "The {n} tools that run my {work}, and the one I dropped.",
+      "example": "The 4 tools that run my one-person agency, and the one I dropped after a month.",
+      "use_when": "people ask how you work and you have opinions about the tools",
+      "goes_wrong": "it turns into a list of logos with no reason for each"
+    },
+    {
+      "n": 14,
+      "name": "Before Your Next",
+      "pattern": "If you {habit}, read this before your next {event}.",
+      "example": "If you send a deck before the first call, read this before your next pitch.",
+      "use_when": "you can save the reader from a specific, common mistake",
+      "goes_wrong": "the warning is too broad to belong to anyone"
+    },
+    {
+      "n": 15,
+      "name": "Early Signs",
+      "pattern": "{n} signs your {thing} is about to {bad outcome}.",
+      "example": "3 signs a client is about to leave, and none of them is a complaint.",
+      "use_when": "you've seen a pattern often enough to name its signs",
+      "goes_wrong": "the signs are obvious ones the reader already knows"
+    },
+    {
+      "n": 16,
+      "name": "Small Win",
+      "pattern": "Small win today: {win}. {Why it matters more than it looks.}",
+      "example": "Small win today: a client paid without me asking. It took 2 years of tiny changes to get here.",
+      "use_when": "a small moment stands for a bigger change",
+      "goes_wrong": "it's only the win, with nothing for the reader to take away"
+    },
+    {
+      "n": 17,
+      "name": "Time Anchor",
+      "pattern": "{Task} used to take me {long time}. It now takes {short time}.",
+      "example": "Writing a week of posts used to take me 5 hours. It now takes 20 minutes.",
+      "use_when": "you cut the time a job takes and can show how",
+      "goes_wrong": "the times are made up or the how is held back to sell something"
+    },
+    {
+      "n": 18,
+      "name": "Unpopular Opinion",
+      "pattern": "Unpopular opinion: {take}.",
+      "example": "Unpopular opinion: most companies don't need a LinkedIn strategy, they need one person who posts.",
+      "use_when": "you hold a view that some of your audience will argue with",
+      "goes_wrong": "the opinion is actually popular, so there's nothing to argue with"
+    },
+    {
+      "n": 19,
+      "name": "Nobody Told Me",
+      "pattern": "Nobody tells you this about {thing}: {truth}.",
+      "example": "Nobody tells you this about going freelance: the hardest month is the third one, not the first.",
+      "use_when": "you learned something the hard way that guides skip",
+      "goes_wrong": "the truth is a cliché everyone has heard"
+    },
+    {
+      "n": 20,
+      "name": "The No",
+      "pattern": "I turned down {offer}. {Why, or what came of it.}",
+      "example": "I turned down a 30,000 dollar contract last week. Best decision I made this year.",
+      "use_when": "saying no to something shows what you stand for",
+      "goes_wrong": "it reads as bragging about being in demand"
+    },
+    {
+      "n": 21,
+      "name": "Take It",
+      "pattern": "Here's the exact {template, script or checklist} I use for {job}. Copy it.",
+      "example": "Here's the exact 4-line email I send when a client goes quiet. Copy it.",
+      "use_when": "you can give away something people can use today",
+      "goes_wrong": "the thing isn't in the post: it's behind a comment or a DM"
+    }
+  ]
+}
